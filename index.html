@@ -1,14 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+
 <body>
-    <button onclick="add3point()">for increase 3 points</button>
-    <button onclick="removeal()">for decrease 1 point</button>
-    <h3 id="rslt"></h3>
+    <section>
+        <h1>Point Counting System</h1>
+        <button onclick="add3point()">for increase 3 points</button>
+        <button onclick="removeal()">for decrease 1 point</button>
+        <h3 id="rslt"></h3>
+    </section>
+    <section>
+        <h1>calculater</h1>
+        <input id="num1" type="number">
+        <input id="num2" type="number">
+        <button onclick="add()">Add</button>
+        <button onclick="multiply()">Multiply</button>
+        <button onclick="subtract()">Subtract</button>
+        <button onclick="divide()">Divide</button>
+        <h3 id="result"></h3>
+    </section>
 </body>
 <script src="./jf.js"></script>
+
 </html>
