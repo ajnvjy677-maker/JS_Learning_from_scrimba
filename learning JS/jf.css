@@ -1,0 +1,52 @@
+
+body {
+    background-color: #016f32;
+    background-image: radial-gradient(
+        rgba(0, 0, 0, 0.08) 1px,
+        transparent 1px
+    );
+    background-size: 4px 4px;
+
+    font-family: Arial, sans-serif;
+    text-align: center;
+    font-weight: bold;
+}
+
+.container {
+    margin-top: 35px;
+}
+
+#title {
+    color: goldenrod;
+    font-size: 48px;
+    margin-bottom: 35px;
+}
+
+#message {
+    color: white;
+    font-size: 23px;
+    font-style: italic;
+}
+
+#cards,
+#sum {
+    color: white;
+    font-size: 23px;
+}
+
+button {
+    display: block;
+    width: 225px;
+    padding: 10px;
+    margin: 6px auto;
+
+    background-color: goldenrod;
+    color: #016f32;
+
+    border: none;
+    border-radius: 3px;
+
+    font-size: 23px;
+    font-weight: bold;
+    cursor: pointer;
+}
