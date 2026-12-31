@@ -59,7 +59,9 @@ function start(){
     tf()
 }
 function tf() {
-    cards.innerText = "Cards:"+card[0] + " " + card[1]
+    for (let i = 0; i < card.length; i++) {
+        cards.innerText +=" " + card[i]
+    }
     sumel.innerText = "Sum:"+sum
     if (sum < 21) {
         message.innerText = "Do you want to draw a new card"
@@ -73,5 +75,7 @@ function tf() {
 function newCard() {
     let newCrd = 4
     sum += newCrd
+    card.push(newCrd)
+    console.log(card)
     tf()
 }
