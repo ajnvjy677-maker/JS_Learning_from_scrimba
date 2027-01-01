@@ -43,8 +43,8 @@ function multiply() {
 }
 
 
-let FirstCard = 6
-let SecondCard = 15
+let FirstCard = getrandomnum()
+let SecondCard = getrandomnum()
 
 let title = document.getElementById("title");
 let message = document.getElementById("message");
@@ -55,10 +55,23 @@ let newCardBtn = document.getElementById("new-card-btn");
 
 let card = [FirstCard,SecondCard]
 let sum = FirstCard + SecondCard
+
+function getrandomnum(){
+    let rn = Math.floor( Math.random()*13)+1
+    if(rn >10){
+        return 10
+    }else if(rn === 1){
+        return 11
+    }else{
+        return rn
+    }
+}
+
 function start(){
     tf()
 }
 function tf() {
+    cards.innerText = "Cards: "
     for (let i = 0; i < card.length; i++) {
         cards.innerText +=" " + card[i]
     }
@@ -73,7 +86,7 @@ function tf() {
 }
 
 function newCard() {
-    let newCrd = 4
+    let newCrd = getrandomnum()
     sum += newCrd
     card.push(newCrd)
     console.log(card)
